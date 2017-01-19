@@ -16,7 +16,7 @@ Tämä on harjoitustyön etusivu
 * Versionumero 0.0.1
 * [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
 * [Oispa kaljaa](http://www.koff.fi/)
-<a href="http://example.com/" target="_blank">example</a>
+
 
 
 
