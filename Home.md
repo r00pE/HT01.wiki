@@ -17,6 +17,6 @@ Tämä on harjoitustyön etusivu
 * [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
 * [Oispa kaljaa](http://www.koff.fi/){:target="_blank"}
 
-
+[test](http://test.com){:target="_blank"}
 
 
