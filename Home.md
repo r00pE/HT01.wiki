@@ -15,7 +15,7 @@ Tämä on harjoitustyön etusivu
 * Nimimerkki: r00pE
 * Versionumero 0.0.1
 * [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
-* [Oispa kaljaa](http://www.koff.fi/)
+* [Oispa kaljaa](http://www.koff.fi/){:target="_blank"}
 
 
 
