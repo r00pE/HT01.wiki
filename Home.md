@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://static1.gamespot.com/uploads/original/375/3750784/2729953-2155922099-6603d.jpg)
+![](http://www.freakingnews.com/pictures/126000/Vladimir-Putin-Taking-a-Selfie-with-a-Bear-126042.jpg)
 
 
 ### Tiedot
