@@ -108,16 +108,16 @@ Asiakkaan ja yleisesti kartoitetut toiminnalliset vaatimukset.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Autektikointi | Tominnallinen | Kuka vastaa | 
-| REQ002 | Salasanan palautus | Tominnallinen | Kuka vastaa | 
-| REQ003 | Kielen valinta | Tominnallinen | Kuka vastaa | 
-| REQ004 | Arvioinnin kommentointi | Tominnallinen | Kuka vastaa | 
-| REQ005 | Mobiilituki | Tominnallinen | Kuka vastaa | 
-| REQ006 | Työn  voi palauttaa joko .pdf tai .doc muodossa | Tominnallinen | Kuka vastaa | 
-| REQ007 | Palvelun oltava toiminnassa 24/7 | Tominnallinen | Kuka vastaa | 
-| REQ008 | Arviointia ei tarvitse tehdä kerralla | Tominnallinen | Kuka vastaa | 
-| REQ009 | Opiskelija näkee vain oman työnsä | Tominnallinen | Kuka vastaa | 
-| REQ010 | Tukipalvelu | Tominnallinen | Kuka vastaa | 
+| REQ001 | Autektikointi | Tominnallinen | Kehittäjä | 
+| REQ002 | Salasanan palautus | Tominnallinen | Ylläpitäjä | 
+| REQ003 | Kielen valinta | Tominnallinen | Kehittäjä | 
+| REQ004 | Arvioinnin kommentointi | Tominnallinen | Kehittäjä | 
+| REQ005 | Mobiilituki | Tominnallinen | Kehittäjä | 
+| REQ006 | Työn  voi palauttaa joko .pdf tai .doc muodossa | Tominnallinen | Kehittäjä | 
+| REQ007 | Palvelun oltava toiminnassa 24/7 | Tominnallinen | Kehittäjä | 
+| REQ008 | Arviointia ei tarvitse tehdä kerralla | Tominnallinen | Kehittäjä | 
+| REQ009 | Opiskelija näkee vain oman työnsä | Tominnallinen | Kehittäjä | 
+| REQ010 | Tukipalvelu | Tominnallinen | Ylläpitäjä | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
