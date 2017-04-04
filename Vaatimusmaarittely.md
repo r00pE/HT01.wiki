@@ -40,13 +40,11 @@ Kun vihdoin opiskelija saa opinnäytetyön valmiiksi hän palauttaa sen arvioita
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+[Profiili 1 - Olli Opiskelija](https://github.com/r00pE/HT01/wiki/Profiili-1---Opiskelija)
+[Profiili 2 - Outi Opiskelija](https://github.com/r00pE/HT01/wiki/Profiili-2---Opiskelija)
+[Profiili 3 - Ossi Opettaja](https://github.com/r00pE/HT01/wiki/Profiili-3-Opettaja)
+[Profiili 4 - Olga Opettaja](https://github.com/r00pE/HT01/wiki/Profiili-4-Opettaja)
+[Profiili 5 - Antti Asiakas](https://github.com/r00pE/HT01/wiki/Profiili-5-Asiakas)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
