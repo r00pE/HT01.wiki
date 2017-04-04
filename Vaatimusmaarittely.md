@@ -132,57 +132,48 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ### Suorituskyky? (Performance)
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+
+| Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ001 | Sivun tulee toimia suurenkin rasituksen alla | Suorituskyky |  
+| REQ002 | Pitää toimia kaikilla selaimilla | Suorituskyky |
+
 
 ### Luotettavuus?
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+
+| Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ001 | Varmuuskopiointi tarpeaksi useasti | Luotettavuus |  
+| REQ002 | Palvelu vaatii tunnistautumisen | Luotettavuus |  
+| REQ003 | Suojattu yhteys | Luotettavuus | 
 
 
 ### Tietoturva?
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+
+| Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ001 | SSL-salaus | Tietoturva | 
+| REQ002 | Palautettavien tiedostojen tarkastaminen viruksista | Tietoturva | 
+| REQ003 | Automaattinen uloskirjautuminen tietyn ajan käyttämättömyyden jälkeen | Tietoturva | 
+| REQ004 | Varmuuskopiointi | Tietoturva | 
+| REQ005 | Tietokannat salattu asianmukaisella tavalla| Tietoturva |
+
 
 ### Käytettävyys
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+
+| Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ001 | Selkeä ulkoasu | Käytettävyys |  
+| REQ002 | Ei mainoksia | Käytettävyys |  
+| REQ003 | Kielen valinta | Käytettävyys | 
+
 
 
 ## Palvelu MockUp-prototyyppi
