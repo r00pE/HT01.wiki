@@ -12,11 +12,11 @@ Digitalisoitu opinnäytetyön arvioiminen. Opiskelija lähettää palveluun työ
 
 ## Ominaisuuteen liittyvät vaatimukset
 
-REQ001 	Autektikointi
-REQ006 	Työn voi palauttaa joko .pdf tai .doc muodossa
-REQ008 	Arviointia ei tarvitse tehdä kerralla
-REQ002 	Palautettavien tiedostojen tarkastaminen viruksista
-REQ004 	Varmuuskopiointi
+* REQ001 	Autektikointi
+* REQ006 	Työn voi palauttaa joko .pdf tai .doc muodossa
+* REQ008 	Arviointia ei tarvitse tehdä kerralla
+* REQ002 	Palautettavien tiedostojen tarkastaminen viruksista
+* REQ004 	Varmuuskopiointi
 
 ## Status:
 Hyväksytty
