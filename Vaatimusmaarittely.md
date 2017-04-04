@@ -40,11 +40,11 @@ Kun vihdoin opiskelija saa opinnäytetyön valmiiksi hän palauttaa sen arvioita
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-*[Profiili 1 - Olli Opiskelija](https://github.com/r00pE/HT01/wiki/Profiili-1---Opiskelija)
-*[Profiili 2 - Outi Opiskelija](https://github.com/r00pE/HT01/wiki/Profiili-2---Opiskelija)
-*[Profiili 3 - Ossi Opettaja](https://github.com/r00pE/HT01/wiki/Profiili-3-Opettaja)
-*[Profiili 4 - Olga Opettaja](https://github.com/r00pE/HT01/wiki/Profiili-4-Opettaja)
-*[Profiili 5 - Antti Asiakas](https://github.com/r00pE/HT01/wiki/Profiili-5-Asiakas)
+* [Profiili 1 - Olli Opiskelija](https://github.com/r00pE/HT01/wiki/Profiili-1---Opiskelija)
+* [Profiili 2 - Outi Opiskelija](https://github.com/r00pE/HT01/wiki/Profiili-2---Opiskelija)
+* [Profiili 3 - Ossi Opettaja](https://github.com/r00pE/HT01/wiki/Profiili-3-Opettaja)
+* [Profiili 4 - Olga Opettaja](https://github.com/r00pE/HT01/wiki/Profiili-4-Opettaja)
+* [Profiili 5 - Antti Asiakas](https://github.com/r00pE/HT01/wiki/Profiili-5-Asiakas)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
