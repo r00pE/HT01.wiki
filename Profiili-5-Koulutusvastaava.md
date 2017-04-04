@@ -1,10 +1,10 @@
-![](https://s-media-cache-ak0.pinimg.com/564x/24/f4/ed/24f4ed929216f7535d9c76bd2b0a1111.jpg)
+![](https://t4.ftcdn.net/jpg/01/13/96/83/240_F_113968326_ER5ITqxFCeDCbhbxDlIrYccnQmmrZjyd.jpg)
 
-* Opettaja
-* Olga on 61-vuotias liiketalouden opettaja JAMK:ssa
-* Olga on erittäin kokenut opettaja JAMK:ssa. Olga on tehnyt asiat aina kynällä ja paperilla, hän vihaakin tietokoneita. Mutta siitä huolimatta on valmis vielä ennen eläkettä kokeilemaan uutta arviointi tapaa.
+* Asiakas
+* Antti on 29-vuotias ICT-alan yrittäjä
+* Antti on ottanut opiskelijoita töihin jo vuosia ja tarjonnut heille mahdollisuuden tehdä opinnäytetyö hänen yrityksessä. Antti on itsekkin valmistunut JAMK:sta ja ottaa mielellään sieltä opiskelijoita
 # Ryhmä/segmentti:
-* Opettaja
-* Arvioija
+* Työnantaja
+* Asiakas
 # Välineet ja vehkeet:
-Ei omista minkäänlaista tietokonetta mutta onneksi hänellä on käytössä JAMK:n hyvät tietokoneet
+Hänen yrityksessään kaikki atk-laitteet aivan viimeisen päälle
