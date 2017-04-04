@@ -135,7 +135,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 
 | Id | Vaatimuksen kuvaus | Kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | REQ001 | Sivun tulee toimia suurenkin rasituksen alla | Suorituskyky |  
 | REQ002 | Pitää toimia kaikilla selaimilla | Suorituskyky |
 
@@ -145,7 +145,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | REQ001 | Varmuuskopiointi tarpeaksi useasti | Luotettavuus |  
 | REQ002 | Palvelu vaatii tunnistautumisen | Luotettavuus |  
 | REQ003 | Suojattu yhteys | Luotettavuus | 
@@ -156,7 +156,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | REQ001 | SSL-salaus | Tietoturva | 
 | REQ002 | Palautettavien tiedostojen tarkastaminen viruksista | Tietoturva | 
 | REQ003 | Automaattinen uloskirjautuminen tietyn ajan käyttämättömyyden jälkeen | Tietoturva | 
@@ -169,7 +169,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 
 | Id | Vaatimuksen kuvaus | kategoria | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | REQ001 | Selkeä ulkoasu | Käytettävyys |  
 | REQ002 | Ei mainoksia | Käytettävyys |  
 | REQ003 | Kielen valinta | Käytettävyys | 
