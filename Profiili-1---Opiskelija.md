@@ -1,5 +1,5 @@
 * Opiskelija
-* Ossi on 27-vuotias kohta valmistuva it-alan insinööri
+* Olli on 27-vuotias kohta valmistuva it-alan insinööri
 * Keskittyy vain opinnäytetyön tekemiseen, ei esim käy töissä. Tavoitteena valmistua ajoissa jotta valtio maksaa osan opintolainasta pois.
 
 # Ryhmä/segmentti:
