@@ -44,7 +44,7 @@ Kun vihdoin opiskelija saa opinnäytetyön valmiiksi hän palauttaa sen arvioita
 * [Profiili 2 - Outi Opiskelija](https://github.com/r00pE/HT01/wiki/Profiili-2---Opiskelija)
 * [Profiili 3 - Ossi Opettaja](https://github.com/r00pE/HT01/wiki/Profiili-3-Opettaja)
 * [Profiili 4 - Olga Opettaja](https://github.com/r00pE/HT01/wiki/Profiili-4-Opettaja)
-* [Profiili 5 - Antti Asiakas](https://github.com/r00pE/HT01/wiki/Profiili-5-Asiakas)
+* [Profiili 5 - Kalle Koulutusvastaava](https://github.com/r00pE/HT01/wiki/Profiili-5-Koulutusvastaava)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
