@@ -1,23 +1,23 @@
-# Testitapaus ID : REQ001
+## Testitapaus ID : REQ001
 
     Testitapauksen suunnittelija: Robert Riikonen
     Testitapauksen hyväksyjä: Robert Riikonen
     Luontipvm : 5.4.2017
 
-# Päivityshistoria
+## Päivityshistoria
 
     versio 0.1 - 5.4.2017 - Robert Riikonen - testitapaus luotu
 
-# Testitapauksen kuvaus
+## Testitapauksen kuvaus
 
 Palvelun englanninkielisen version toimivuuden testaaminen. Samalla kartoitetaan käännösvirheitä.
-# Lähde testille
+## Lähde testille
 
 REQ010: Palvelun täytyy toimia myös englanniksi
-# Alkutilanne (Pre-state):
+## Alkutilanne (Pre-state):
 
 Palvelun suomenkielisen version tulee olla valmiina ja testattuna.
-# Testiaskeleet (Test Steps)
+## Testiaskeleet (Test Steps)
 
     Kirjaudu palveluun
     Vaihda kieli englanniksi siihen tarkoitetulla nappulalla
@@ -26,12 +26,12 @@ Palvelun suomenkielisen version tulee olla valmiina ja testattuna.
     Kokeile arvioiden lähettämistä palvelussa
     Varmista, että näistä tulee sähköposti- sekä tekstiviesti-ilmoitus
 
-# Huomioitava testin aikana
+## Huomioitava testin aikana
 
 Mikäli testauksen aikana löytyy käännösvirheitä, tulee ne ilmoittaa kehittäjille.
-# Testin lopputilanne (End-State)
+## Testin lopputilanne (End-State)
 
 Palvelu toimii myös englanninkielisellä versiolla ja mahdolliset käännösvirheet on toimitettu kehittäjille.
-# Testin "tuomio"/tulos (Pass/Fail Criteria):
+## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 *PASS:
