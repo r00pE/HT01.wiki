@@ -59,6 +59,8 @@ Kun vihdoin opiskelija saa opinnäytetyön valmiiksi hän palauttaa sen arvioita
  
 ## Yleiset käyttötapaukset (General Use Cases)
 
+![](https://raw.githubusercontent.com/r00pE/HT01/master/Untitled%20Diagram67.jpg)
+
 | Id | Käyttötapaus | 
 |:-:|:-:|
 | 1 | [Palveluun kirjautuminen](https://github.com/r00pE/HT01/wiki/K%C3%A4ytt%C3%B6tapaus-1) |  
