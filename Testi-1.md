@@ -10,28 +10,24 @@
 
 ## Testitapauksen kuvaus
 
-Palvelun englanninkielisen version toimivuuden testaaminen. Samalla kartoitetaan käännösvirheitä.
+Palveluun kirjautuminen JAMK:n opiskelijatunnuksella.
 ## Lähde testille
+ [Palveluun kirjautuminen](https://github.com/r00pE/HT01/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
-REQ010: Palvelun täytyy toimia myös englanniksi
 ## Alkutilanne (Pre-state):
 
-Palvelun suomenkielisen version tulee olla valmiina ja testattuna.
+Käyttäjälä tulee olla tunnukset ja olla kirjautumis-sivulla
 ## Testiaskeleet (Test Steps)
-
-    Kirjaudu palveluun
-    Vaihda kieli englanniksi siihen tarkoitetulla nappulalla
-    Kokeile kirjautumista eri tunnuksilla
-    Kokeile testiopinnäytetyön lataamista sivulle
-    Kokeile arvioiden lähettämistä palvelussa
-    Varmista, että näistä tulee sähköposti- sekä tekstiviesti-ilmoitus
+1. Menee palvelun netti-sivuille
+2. Painaa kirjaudu-painiketta
+3. Syöttää oman käyttäjätunnuksen ja salasanan
+4. Kirjautuu palveluun sisään
 
 ## Huomioitava testin aikana
-
-Mikäli testauksen aikana löytyy käännösvirheitä, tulee ne ilmoittaa kehittäjille.
+Kirjautumisen tulee tapahtua nopeasti. Onnistuneen sisäänkirjauksen jälkeen käyttäjän nimi ilmestyy sivuille
 ## Testin lopputilanne (End-State)
 
-Palvelu toimii myös englanninkielisellä versiolla ja mahdolliset käännösvirheet on toimitettu kehittäjille.
+Käyttäjä ei voinut kirjautua sivuille ilman tunnuksia. 
 ## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-*PASS:
+* PASS
