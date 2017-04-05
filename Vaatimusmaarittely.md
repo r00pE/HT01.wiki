@@ -50,7 +50,7 @@ Kun vihdoin opiskelija saa opinnäytetyön valmiiksi hän palauttaa sen arvioita
 
 
 
-[](https://github.com/r00pE/HT01/blob/master/Untitled%20Diagram.jpg)
+[](https://raw.githubusercontent.com/r00pE/HT01/master/Untitled%20Diagram.jpg)
 
 ## Asiakaspolku (Customer Journey)
 
