@@ -9,25 +9,23 @@
 * versio 0.1 - 5.4.2017 - Robert Riikonen - testitapaus luotu
 
 ## Testitapauksen kuvaus
-
-Palveluun kirjautuminen JAMK:n opiskelijatunnuksella.
+Palvelussa voitava valita kieli suomen, ruotsin ja englannin väliltä
 ## Lähde testille
-[Palveluun kirjautuminen](https://github.com/r00pE/HT01/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+REQ003 	Kielen valinta
 
 ## Alkutilanne (Pre-state):
 
-Käyttäjälä tulee olla tunnukset ja olla kirjautumis-sivulla
+Oletuksena palvelun kieli suomi
 ## Testiaskeleet (Test Steps)
-1. Menee palvelun netti-sivuille
-2. Painaa kirjaudu-painiketta
-3. Syöttää oman käyttäjätunnuksen ja salasanan
-4. Kirjautuu palveluun sisään
-
+1. Kirjautuu palveluun
+2. Vasemmassa ylälaidassa on Suomen-lipun kuva
+3. Lippua painamalla avautuu valikko jossa Ruotsin- ja Englannin lipun kuva
+4. Kokeillaan että sivusto toimii molemmilla kielillä
 ## Huomioitava testin aikana
-Kirjautumisen tulee tapahtua nopeasti. Onnistuneen sisäänkirjauksen jälkeen käyttäjän nimi ilmestyy sivuille
+Kielen vaihdon tulee tapahtua nopeasti. Myöskin kohdan on oltava selkeästi esillä.
 ## Testin lopputilanne (End-State)
 
-Käyttäjä ei voinut kirjautua sivuille ilman tunnuksia. 
+Sivusto toimi moitteettomasti kaikilla kolmella kielellä. Testauksen aikana ei löytynyt käännösvirheitä 
 ## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 * PASS
