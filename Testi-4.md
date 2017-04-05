@@ -12,22 +12,22 @@
 
 Palveluun kirjautuminen JAMK:n opiskelijatunnuksella.
 ## Lähde testille
-[Palveluun kirjautuminen](https://github.com/r00pE/HT01/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+REQ008 	Arviointia ei tarvitse tehdä kerralla
 
 ## Alkutilanne (Pre-state):
 
-Käyttäjälä tulee olla tunnukset ja olla kirjautumis-sivulla
+Toiminto on testausta vailla valmis
 ## Testiaskeleet (Test Steps)
-1. Menee palvelun netti-sivuille
-2. Painaa kirjaudu-painiketta
-3. Syöttää oman käyttäjätunnuksen ja salasanan
-4. Kirjautuu palveluun sisään
+1. Kirjaudu palveluu arvostelijana
+2. Valitse testiopinnäytetyö
+3. Rupea arvioimaan sitä
+4. Jossai välissä yritä sulkea arviointi-lomaketta
+5. Saa ilmoitus että kaikki siihen asti tehdyt muutokset tallentuu jos suljet sen
+6. Kirjaudu ulos ja sisään ja huomaa että pystyt jatkamaan mihin olit juuri jäänyt
 
-## Huomioitava testin aikana
-Kirjautumisen tulee tapahtua nopeasti. Onnistuneen sisäänkirjauksen jälkeen käyttäjän nimi ilmestyy sivuille
 ## Testin lopputilanne (End-State)
 
-Käyttäjä ei voinut kirjautua sivuille ilman tunnuksia. 
+Arvosetelija pystyi jatkamaan kohdasta mihin oli viimeksi jäänyt 
 ## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 * PASS
