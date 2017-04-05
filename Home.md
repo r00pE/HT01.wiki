@@ -15,7 +15,7 @@ Tämä on harjoitustyön etusivu
 * Nimimerkki: r00pE
 * Versionumero 0.0.1
 * [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
-* [Oispa kaljaa](http://www.koff.fi/)
+
 
 
 
