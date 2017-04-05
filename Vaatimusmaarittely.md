@@ -193,13 +193,13 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:
+| REQ001 | Vaatimus? | 
+| REQ002 | Vaatimus? | 
+| REQ003 | Vaatimus? |  
+| REQ004 | Vaatimus? | 
+| REQ005 | Vaatimus? | 
 
 ### Dokumentit, standardit ja lähteet
 
