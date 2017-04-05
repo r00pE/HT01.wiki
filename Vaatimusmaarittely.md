@@ -195,11 +195,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:
-| REQ001 | Vaatimus? | 
-| REQ002 | Vaatimus? | 
-| REQ003 | Vaatimus? |  
-| REQ004 | Vaatimus? | 
-| REQ005 | Vaatimus? | 
+| REQ001 | [Palveluun kirjautuminen](https://github.com/r00pE/HT01/wiki/Testi-1) | 
+| REQ002 | [Salasanan palautus](https://github.com/r00pE/HT01/wiki/Testi-2) | 
+| REQ003 | [Kielen valinta](https://github.com/r00pE/HT01/wiki/Testi-3) |  
+| REQ004 | [Arviointia ei tarvitse tehdä kerralla](https://github.com/r00pE/HT01/wiki/Testi-4) | 
+| REQ005 | [Vittu](https://github.com/r00pE/HT01/wiki/Testi-5) | 
 
 ### Dokumentit, standardit ja lähteet
 
