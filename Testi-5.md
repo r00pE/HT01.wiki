@@ -1,4 +1,4 @@
-## Testitapaus ID : REQ001
+## Testitapaus ID : REQ005
 
 * Testitapauksen suunnittelija: Robert Riikonen
 * Testitapauksen hyväksyjä: Robert Riikonen
@@ -10,24 +10,24 @@
 
 ## Testitapauksen kuvaus
 
-Palveluun kirjautuminen JAMK:n opiskelijatunnuksella.
+Tietoturvan kannalta on tärkeää että palvelusta kirjautuu ulos automaattisesti jos ei ole käyttänyt sivua tiettyyn aikaan. Tämä ominaisuus on erittäin tärkeä jos palvelua käyttää yleisillä tietokoneilla esim. koulussa.
 ## Lähde testille
-[Palveluun kirjautuminen](https://github.com/r00pE/HT01/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+REQ003 	Automaattinen uloskirjautuminen tietyn ajan käyttämättömyyden jälkeen
 
 ## Alkutilanne (Pre-state):
 
 Käyttäjälä tulee olla tunnukset ja olla kirjautumis-sivulla
 ## Testiaskeleet (Test Steps)
-1. Menee palvelun netti-sivuille
-2. Painaa kirjaudu-painiketta
-3. Syöttää oman käyttäjätunnuksen ja salasanan
-4. Kirjautuu palveluun sisään
+1. Käyttäjä kirjautuu palveluun
+2. Jättää sivun auki eikä tee mitään
+3. 30min kuluttua tulee ilmoitus että käyttäjä kirjataan ulos 30s sisällä jos ei tee mitään
+4. Käyttäjä ei tee mitään ja hänet kirjataan ulos
+5. Tehdään uudestaan kohdat 1-3
+6. Nyt kun tulee 30s ilmoitus liikutetaan hiirtä ja käyttäjä pysyy palvelussa
 
-## Huomioitava testin aikana
-Kirjautumisen tulee tapahtua nopeasti. Onnistuneen sisäänkirjauksen jälkeen käyttäjän nimi ilmestyy sivuille
 ## Testin lopputilanne (End-State)
 
-Käyttäjä ei voinut kirjautua sivuille ilman tunnuksia. 
+Käyttäjä kirjautui ulos palvelusta määrätyn ajan jälkeen. Myöskin jos halusi pysyä sivuilla sekin toiminto toimi 
 ## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 * PASS
