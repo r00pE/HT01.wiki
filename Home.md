@@ -2,7 +2,7 @@ TTOS0100 Kurssin harjoitustyö HT0
 
 Tämä on harjoitustyön etusivu
 
-
+![](https://github.com/r00pE/HT01/blob/master/Untitled%20Diagram1.xml)
 
 # XXXX-palvelun vaatimusmäärittely
 
