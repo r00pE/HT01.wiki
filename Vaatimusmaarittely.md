@@ -56,6 +56,9 @@ Kun vihdoin opiskelija saa opinnäytetyön valmiiksi hän palauttaa sen arvioita
 
 
 ![](https://raw.githubusercontent.com/r00pE/HT01/master/Untitled%20Diagram1.jpg)
+
+## Touchpoint
+![](https://raw.githubusercontent.com/r00pE/HT01/master/Untitled%20Diagram456.jpg)
  
 ## Yleiset käyttötapaukset (General Use Cases)
 
