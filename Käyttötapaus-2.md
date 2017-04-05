@@ -1,5 +1,5 @@
 # Salasanan Palautus
-Jos palvelun käyttäjä on unohtanut salasanansa, se on voitava palauttaa helposti, nopeasti mutta turvallisesti
+Jos palvelun käyttäjä on unohtanut salasanansa, se on voitava palauttaa helposti, nopeasti ja turvallisesti
 
 ## Laatija Robert Riikonen
 5.4.2017
@@ -11,4 +11,4 @@ Jos palvelun käyttäjä on unohtanut salasanansa, se on voitava palauttaa helpo
 4. Käyttäjä lähettää teidot ja saa s-postiinsa linkin jonka avulla voi luoda uuden salasanan
 
 ## Poikkeukset
-Mikäli käyttäjä ei muista käyttäjätunnustaan tai rekisteröitäessä antamaansa s-postia hän joutuu käymään JAMK:n kansliassa henk.koht palauttamaan tunnukset. 
+Mikäli käyttäjä ei muista käyttäjätunnustaan tai rekisteröitäessä antamaansa s-postia hän joutuu käymään JAMK:n kansliassa henk.koht palauttamassa tunnukset. 
