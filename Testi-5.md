@@ -23,8 +23,8 @@ Käyttäjälä tulee olla tunnukset ja olla kirjautumis-sivulla
 3. 30min kuluttua tulee ilmoitus että käyttäjä kirjataan ulos 30s sisällä jos ei tee mitään
 4. Käyttäjä ei tee mitään ja hänet kirjataan ulos
 5. Tehdään uudestaan kohdat 1-3
-6. Nyt kun tulee 30s ilmoitus liikutetaan hiirtä ja käyttäjä pysyy palvelussa
-
+6. Nyt kun tulee 30s ilmoitus liikutetaan hiirtä 
+7. Käyttäjä pysyy kirjautuneena palveluun
 ## Testin lopputilanne (End-State)
 
 Käyttäjä kirjautui ulos palvelusta määrätyn ajan jälkeen. Myöskin jos halusi pysyä sivuilla sekin toiminto toimi 
