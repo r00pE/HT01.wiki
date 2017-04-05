@@ -1,12 +1,12 @@
 ## Testitapaus ID : REQ001
 
-Testitapauksen suunnittelija: Robert Riikonen
-Testitapauksen hyväksyjä: Robert Riikonen
-Luontipvm : 5.4.2017
+* Testitapauksen suunnittelija: Robert Riikonen
+* Testitapauksen hyväksyjä: Robert Riikonen
+* Luontipvm : 5.4.2017
 
 ## Päivityshistoria
 
-versio 0.1 - 5.4.2017 - Robert Riikonen - testitapaus luotu
+* versio 0.1 - 5.4.2017 - Robert Riikonen - testitapaus luotu
 
 ## Testitapauksen kuvaus
 
