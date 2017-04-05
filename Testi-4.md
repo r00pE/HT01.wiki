@@ -10,7 +10,7 @@
 
 ## Testitapauksen kuvaus
 
-Palveluun kirjautuminen JAMK:n opiskelijatunnuksella.
+Koska opinnäytetyöt ovat niin laajoja ei voida olettaa että arviointi tehdään kerralla. Sitä varten arviointi pitää voida keskeyttää ja jatkaa milloin arvioija haluaa
 ## Lähde testille
 REQ008 	Arviointia ei tarvitse tehdä kerralla
 
