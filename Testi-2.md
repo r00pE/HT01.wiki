@@ -1,4 +1,4 @@
-## Testitapaus ID : REQ001
+## Testitapaus ID : REQ002
 
 * Testitapauksen suunnittelija: Robert Riikonen
 * Testitapauksen hyväksyjä: Robert Riikonen
@@ -12,22 +12,22 @@
 
 Palveluun kirjautuminen JAMK:n opiskelijatunnuksella.
 ## Lähde testille
-[Palveluun kirjautuminen](https://github.com/r00pE/HT01/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+[Salasanan palautus](https://github.com/r00pE/HT01/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
 ## Alkutilanne (Pre-state):
 
-Käyttäjälä tulee olla tunnukset ja olla kirjautumis-sivulla
+Käyttäjä saa linkin s-postiin salasanan vaihtoon jos sitä pyytää/tarvitsee
 ## Testiaskeleet (Test Steps)
-1. Menee palvelun netti-sivuille
-2. Painaa kirjaudu-painiketta
-3. Syöttää oman käyttäjätunnuksen ja salasanan
-4. Kirjautuu palveluun sisään
+1. Käyttäjä ei muista salasanaansa
+2. Käyttäjää pyydetään kirjoittamaan rekisteröityessä antamansa s-posti
+3. Käyttäjä saa linkin s-postiinsa uuden salasanan luomiseen
+4. Käyttäjä tekee uuden salasanan ja pääsee kirjautumaan palveluun
 
 ## Huomioitava testin aikana
-Kirjautumisen tulee tapahtua nopeasti. Onnistuneen sisäänkirjauksen jälkeen käyttäjän nimi ilmestyy sivuille
+Palvelun ilmoitettava että 5 epäonnistuneen kirjautumisen jälkeen tunnus lukitaan
 ## Testin lopputilanne (End-State)
 
-Käyttäjä ei voinut kirjautua sivuille ilman tunnuksia. 
+Käyttäjä sai linkin uuden salasanan luomiseen
 ## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 * PASS
